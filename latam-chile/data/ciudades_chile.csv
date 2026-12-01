@@ -1,0 +1,5 @@
+id,pais,nombre,n_arriendo,n_venta,n_m2,n_venta_m2,arriendo_usd,arriendo_local,arriendo_ppa,arriendo_m2_usd,venta_m2_usd,venta_usd,rentabilidad,pct_salario,area_m2,dias,pct_mascotas,pct_amoblado,pct_apartamento,pct_casa,pct_apartaestudio,pct_habitacion,url,moneda,pais_nombre
+santiago,cl,Santiago,33094,110820,29150,96445,448,444680,946,10.08,2582,189243,4.7,83,46,,2.5,10,91.3,8.6,0,0,https://www.aptologia.com/estudios/latam/ciudad/santiago,CLP,Chile
+vina-del-mar,cl,Viña del Mar,2413,9551,2247,9127,655,650000,1383,9.72,2632,251983,4.4,121,70,,1.7,22.5,89.7,10.3,0,0,https://www.aptologia.com/estudios/latam/ciudad/vina-del-mar,CLP,Chile
+concepcion,cl,Concepción,3022,5441,2641,4908,524,520000,1106,10.17,2163,167331,5.6,96,54,,0.9,12.5,88.1,11.9,0,0,https://www.aptologia.com/estudios/latam/ciudad/concepcion,CLP,Chile
+valparaiso,cl,Valparaíso,1257,3246,1095,2817,464,460000,979,8.28,1771,130797,5.6,85,58,,0.6,19.6,87.7,12.3,0,0,https://www.aptologia.com/estudios/latam/ciudad/valparaiso,CLP,Chile

@@ -1,0 +1,7 @@
+id,pais,nombre,n_arriendo,n_venta,n_m2,n_venta_m2,arriendo_usd,arriendo_local,arriendo_ppa,arriendo_m2_usd,venta_m2_usd,venta_usd,rentabilidad,pct_salario,area_m2,dias,pct_mascotas,pct_amoblado,pct_apartamento,pct_casa,pct_apartaestudio,pct_habitacion,url,moneda,pais_nombre
+buenos-aires,ar,Buenos Aires,11300,21478,10915,21194,600,928218,1658,13.45,2340,168000,6.9,272,45,,,7.1,76.1,4.2,19.8,0,https://www.aptologia.com/estudios/latam/ciudad/buenos-aires,ARS,Argentina
+cordoba,ar,Córdoba,923,864,842,846,633,980000,1750,8.16,1442,137750,6.8,287,80,,,6.9,54.2,38.9,6.9,0,https://www.aptologia.com/estudios/latam/ciudad/cordoba,ARS,Argentina
+tigre,ar,Tigre,633,739,621,690,1300,2011139,3591,14.1,2450,235000,6.9,590,94,,,8.8,49,43.3,7.7,0,https://www.aptologia.com/estudios/latam/ciudad/tigre,ARS,Argentina
+rosario,ar,Rosario,843,440,723,431,420,650000,1161,8.08,1154,165000,8.4,191,52,,,5.2,66.8,20.2,13,0,https://www.aptologia.com/estudios/latam/ciudad/rosario,ARS,Argentina
+san-isidro,ar,San Isidro,504,622,500,611,1300,2011139,3591,13.51,2300,265000,7.1,590,95,,,2.4,56.3,40.5,3.2,0,https://www.aptologia.com/estudios/latam/ciudad/san-isidro,ARS,Argentina
+vicente-lopez,ar,Vicente López,486,574,477,555,1100,1701733,3039,14.84,2500,249000,7.1,499,75,,,1.6,61.1,28.2,10.7,0,https://www.aptologia.com/estudios/latam/ciudad/vicente-lopez,ARS,Argentina

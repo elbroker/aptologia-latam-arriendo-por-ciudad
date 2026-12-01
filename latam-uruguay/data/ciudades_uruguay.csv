@@ -1,0 +1,4 @@
+id,pais,nombre,n_arriendo,n_venta,n_m2,n_venta_m2,arriendo_usd,arriendo_local,arriendo_ppa,arriendo_m2_usd,venta_m2_usd,venta_usd,rentabilidad,pct_salario,area_m2,dias,pct_mascotas,pct_amoblado,pct_apartamento,pct_casa,pct_apartaestudio,pct_habitacion,url,moneda,pais_nombre
+montevideo,uy,Montevideo,7273,12516,7115,12290,737,30000,952,15.15,2780,175430,6.5,118,50,,23.3,9.9,74.5,11.8,13.7,0,https://www.aptologia.com/estudios/latam/ciudad/montevideo,UYU,Uruguay
+punta-del-este,uy,Punta del Este,3837,14434,2736,13151,4200,170951,5427,27.96,3311,440000,10.1,670,142,,3.1,5.1,64.7,34.1,1.2,0,https://www.aptologia.com/estudios/latam/ciudad/punta-del-este,UYU,Uruguay
+maldonado,uy,Maldonado,69,705,46,648,,,,,2200,168000,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/maldonado,UYU,Uruguay

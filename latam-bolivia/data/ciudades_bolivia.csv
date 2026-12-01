@@ -1,0 +1,4 @@
+id,pais,nombre,n_arriendo,n_venta,n_m2,n_venta_m2,arriendo_usd,arriendo_local,arriendo_ppa,arriendo_m2_usd,venta_m2_usd,venta_usd,rentabilidad,pct_salario,area_m2,dias,pct_mascotas,pct_amoblado,pct_apartamento,pct_casa,pct_apartaestudio,pct_habitacion,url,moneda,pais_nombre
+santa-cruz-de-la-sierra,bo,Santa Cruz de la Sierra,2508,7607,2279,7099,600,7077,2573,6.63,977,129000,8.1,214,100,,3.2,35.8,52,35.2,12.8,0,https://www.aptologia.com/estudios/latam/ciudad/santa-cruz-de-la-sierra,BOB,Bolivia
+la-paz,bo,La Paz,487,944,478,912,650,7666,2788,5.44,1054,165000,6.2,232,130,,2.7,36.3,77.2,18.5,4.3,0,https://www.aptologia.com/estudios/latam/ciudad/la-paz,BOB,Bolivia
+cochabamba,bo,Cochabamba,155,893,151,860,350,4128,1501,4.16,986,105000,5.1,125,100,,2.6,23.2,78.7,7.1,14.2,0,https://www.aptologia.com/estudios/latam/ciudad/cochabamba,BOB,Bolivia

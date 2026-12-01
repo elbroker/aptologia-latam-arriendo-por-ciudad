@@ -1,0 +1,64 @@
+id,pais,nombre,n_arriendo,n_venta,n_m2,n_venta_m2,arriendo_usd,arriendo_local,arriendo_ppa,arriendo_m2_usd,venta_m2_usd,venta_usd,rentabilidad,pct_salario,area_m2,dias,pct_mascotas,pct_amoblado,pct_apartamento,pct_casa,pct_apartaestudio,pct_habitacion,url,moneda,pais_nombre
+sao-paulo,br,São Paulo,28858,15625,28703,15360,590,3330,1281,11.02,2054,167927,6.4,205,54,,,2.1,69.4,16.7,13.9,0,https://www.aptologia.com/estudios/latam/ciudad/sao-paulo,BRL,Brasil
+belo-horizonte,br,Belo Horizonte,3596,7897,3550,7764,655,3700,1423,7.03,1349,152258,6.3,228,87,,,0.8,69.8,24.4,5.8,0,https://www.aptologia.com/estudios/latam/ciudad/belo-horizonte,BRL,Brasil
+rio-de-janeiro,br,Rio de Janeiro,6001,726,5946,724,496,2800,1077,6,2151,273976,3.3,173,70,,,0.3,71.4,23.7,4.9,0,https://www.aptologia.com/estudios/latam/ciudad/rio-de-janeiro,BRL,Brasil
+porto-alegre,br,Porto Alegre,4828,729,4795,721,513,2900,1115,6.87,1536,116849,5.4,179,65,,,0.6,71.7,19.5,8.8,0,https://www.aptologia.com/estudios/latam/ciudad/porto-alegre,BRL,Brasil
+curitiba,br,Curitiba,1606,1755,1578,1750,522,2950,1135,8.66,2633,295392,3.9,182,64,,,4.2,64.4,20.5,15.1,0,https://www.aptologia.com/estudios/latam/ciudad/curitiba,BRL,Brasil
+florianopolis,br,Florianópolis,102,3025,102,3014,,,,11.85,2367,260255,6,,81,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/florianopolis,BRL,Brasil
+brasilia,br,Brasília,139,2915,130,2853,,,,11.12,1624,292123,8.2,,55,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/brasilia,BRL,Brasil
+fortaleza,br,Fortaleza,9,1528,8,1513,,,,,1033,106581,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/fortaleza,BRL,Brasil
+canoas,br,Canoas,80,1391,78,1358,,,,,919,93834,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/canoas,BRL,Brasil
+guara,br,Guará,29,1283,29,1283,,,,,1061,146947,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/guara,BRL,Brasil
+lagoa-santa,br,Lagoa Santa,22,1253,22,1243,,,,,1302,233699,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/lagoa-santa,BRL,Brasil
+aguas-claras,br,Águas Claras,30,1221,30,1221,,,,,1320,147832,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/aguas-claras,BRL,Brasil
+sobradinho,br,Sobradinho,18,987,18,961,,,,,567,135439,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/sobradinho,BRL,Brasil
+caxias-do-sul,br,Caxias do Sul,10,824,10,816,,,,,1322,161907,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/caxias-do-sul,BRL,Brasil
+santo-andre,br,Santo André,71,751,69,750,,,,,1225,104987,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/santo-andre,BRL,Brasil
+pelotas,br,Pelotas,150,508,146,502,319,1800,692,4.66,632,74350,8.8,111,57,,,17.3,76,24,0,0,https://www.aptologia.com/estudios/latam/ciudad/pelotas,BRL,Brasil
+samambaia,br,Samambaia,5,642,5,642,,,,,834,64267,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/samambaia,BRL,Brasil
+sao-leopoldo,br,São Leopoldo,62,544,57,532,,,,,796,103571,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/sao-leopoldo,BRL,Brasil
+gravatai,br,Gravataí,58,509,54,462,,,,,835,77900,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/gravatai,BRL,Brasil
+taguatinga,br,Taguatinga,0,566,0,566,,,,,667,123931,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/taguatinga,BRL,Brasil
+vicente-pires,br,Vicente Pires,0,553,0,545,,,,,628,228387,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/vicente-pires,BRL,Brasil
+jacarei,br,Jacareí,33,468,33,464,,,,,910,109502,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/jacarei,BRL,Brasil
+sao-jose,br,São José,0,491,0,488,,,,,1509,135439,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/sao-jose,BRL,Brasil
+ubatuba,br,Ubatuba,39,451,20,444,,,,,1738,155799,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/ubatuba,BRL,Brasil
+cotia,br,Cotia,50,419,49,418,,,,,1124,239010,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/cotia,BRL,Brasil
+sapucaia-do-sul,br,Sapucaia do Sul,11,434,10,402,,,,,694,59221,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/sapucaia-do-sul,BRL,Brasil
+palhoca,br,Palhoça,8,421,8,420,,,,,1509,149603,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/palhoca,BRL,Brasil
+esteio,br,Esteio,30,376,15,307,,,,,732,70818,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/esteio,BRL,Brasil
+jaragua-do-sul,br,Jaraguá do Sul,105,265,89,247,,,,,1069,129774,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/jaragua-do-sul,BRL,Brasil
+santos,br,Santos,48,306,48,304,,,,,1465,131898,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/santos,BRL,Brasil
+mogi-das-cruzes,br,Mogi das Cruzes,58,293,58,293,,,,,1427,239010,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/mogi-das-cruzes,BRL,Brasil
+eusebio,br,Eusébio,3,334,3,332,,,,,1020,150078,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/eusebio,BRL,Brasil
+rio-grande,br,Rio Grande,66,257,11,150,,,,,731,76129,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/rio-grande,BRL,Brasil
+sao-caetano-do-sul,br,São Caetano do Sul,27,292,27,292,,,,,1453,161110,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/sao-caetano-do-sul,BRL,Brasil
+sao-bernardo-do-campo,br,São Bernardo do Campo,22,290,22,288,,,,,1243,120550,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/sao-bernardo-do-campo,BRL,Brasil
+nova-lima,br,Nova Lima,44,267,43,267,,,,,2966,518616,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/nova-lima,BRL,Brasil
+passo-fundo,br,Passo Fundo,96,214,93,214,,,,,1110,104368,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/passo-fundo,BRL,Brasil
+itajai,br,Itajaí,37,272,37,272,,,,,2216,192093,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/itajai,BRL,Brasil
+ceilandia,br,Ceilândia,0,298,0,289,,,,,513,65506,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/ceilandia,BRL,Brasil
+sao-vicente,br,São Vicente,32,265,32,261,,,,,912,63736,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/sao-vicente,BRL,Brasil
+sorocaba,br,Sorocaba,47,250,41,227,,,,,1114,113308,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/sorocaba,BRL,Brasil
+farroupilha,br,Farroupilha,14,277,13,265,,,,,935,90730,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/farroupilha,BRL,Brasil
+riacho-fundo,br,Riacho Fundo,0,288,0,288,,,,,588,90293,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/riacho-fundo,BRL,Brasil
+novo-hamburgo,br,Novo Hamburgo,88,191,86,189,,,,,1048,109078,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/novo-hamburgo,BRL,Brasil
+pouso-alegre,br,Pouso Alegre,22,244,17,238,,,,,885,122603,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/pouso-alegre,BRL,Brasil
+petropolis,br,Petrópolis,13,245,10,195,,,,,1059,126587,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/petropolis,BRL,Brasil
+conselheiro-lafaiete,br,Conselheiro Lafaiete,20,228,18,225,,,,,584,79670,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/conselheiro-lafaiete,BRL,Brasil
+bage,br,Bagé,43,195,9,74,,,,,,51343,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/bage,BRL,Brasil
+itapema,br,Itapema,0,228,0,227,,,,,3098,411600,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/itapema,BRL,Brasil
+londrina,br,Londrina,46,179,46,179,,,,,984,88522,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/londrina,BRL,Brasil
+guarulhos,br,Guarulhos,11,210,11,209,,,,,1356,97374,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/guarulhos,BRL,Brasil
+praia-grande,br,Praia Grande,7,213,7,212,,,,,1166,69047,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/praia-grande,BRL,Brasil
+sao-joao-del-rei,br,São João Del Rei,5,211,5,168,,,,,726,78168,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/sao-joao-del-rei,BRL,Brasil
+hortolandia,br,Hortolândia,11,201,11,200,,,,,929,63736,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/hortolandia,BRL,Brasil
+taubate,br,Taubaté,24,185,24,184,,,,,1146,159340,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/taubate,BRL,Brasil
+cabo-frio,br,CABO FRIO,1,205,1,203,,,,,1134,138095,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/cabo-frio,BRL,Brasil
+imbituba,br,Imbituba,4,179,4,171,,,,,1003,97374,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/imbituba,BRL,Brasil
+araraquara,br,Araraquara,17,165,16,162,,,,,648,67277,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/araraquara,BRL,Brasil
+contagem,br,Contagem,8,170,8,157,,,,,916,90885,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/contagem,BRL,Brasil
+vila-velha,br,Vila Velha,0,177,0,176,,,,,2670,206798,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/vila-velha,BRL,Brasil
+campinas,br,Campinas,25,150,25,150,,,,,1385,161996,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/campinas,BRL,Brasil
+atibaia,br,Atibaia,1,172,1,171,,,,,1453,185897,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/atibaia,BRL,Brasil
+campos-do-jordao,br,Campos do Jordão,1,157,1,154,,,,,1534,230158,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/campos-do-jordao,BRL,Brasil

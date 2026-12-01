@@ -1,0 +1,4 @@
+id,pais,nombre,n_arriendo,n_venta,n_m2,n_venta_m2,arriendo_usd,arriendo_local,arriendo_ppa,arriendo_m2_usd,venta_m2_usd,venta_usd,rentabilidad,pct_salario,area_m2,dias,pct_mascotas,pct_amoblado,pct_apartamento,pct_casa,pct_apartaestudio,pct_habitacion,url,moneda,pais_nombre
+lima,pe,Lima,5421,25733,5294,25480,1002,3411,1834,10.25,2252,227517,5.5,302,103,,29.6,35.6,86.5,10.2,3.3,0,https://www.aptologia.com/estudios/latam/ciudad/lima,PEN,Perú
+arequipa,pe,Arequipa,88,1160,84,1132,,,,,1213,183178,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/arequipa,PEN,Perú
+callao,pe,Callao,35,336,35,327,,,,,1071,111047,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/callao,PEN,Perú

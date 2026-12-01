@@ -1,0 +1,55 @@
+{
+ "slug": "latam-colombia",
+ "title_es": "Arriendo y vivienda en Colombia: precios por ciudad en moneda local y dólares (Aptología, corte 14 nov 2026)",
+ "title_en": "Rent and housing prices in Colombia by city, local currency and USD (Aptología, 14 Nov 2026 cut-off)",
+ "url": "https://www.aptologia.com/estudios/latam/colombia",
+ "desc_es": "Arriendo, venta por m², rentabilidad y % del salario mínimo por ciudad en Colombia, con n.",
+ "links": [
+  "https://www.aptologia.com/estudios/latam/colombia",
+  "https://www.aptologia.com/estudios/latam/json/colombia.json",
+  "https://www.aptologia.com/llms/colombia-full.txt",
+  "https://www.aptologia.com/estudios/latam"
+ ],
+ "files": [
+  {
+   "name": "ciudades_colombia.csv",
+   "source": "https://www.aptologia.com/estudios/latam/json/colombia.json",
+   "rows": 97,
+   "header": "id,pais,nombre,n_arriendo,n_venta,n_m2,n_venta_m2,arriendo_usd,arriendo_local,arriendo_ppa,arriendo_m2_usd,venta_m2_usd,venta_usd,rentabilidad,pct_salario,area_m2,dias,pct_mascotas,pct_amoblado,pct_apartamento,pct_casa,pct_apartaestudio,pct_habitacion,url,moneda,pais_nombre"
+  }
+ ],
+ "nfiles": 1,
+ "nrows": 97,
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptologia (2026). Arriendo y vivienda en Latinoamérica. Corte del 14 de noviembre de 2026. https://www.aptologia.com/estudios/latam/colombia. CC BY 4.0.",
+ "variables": [
+  "id",
+  "pais",
+  "nombre",
+  "n_arriendo",
+  "n_venta",
+  "n_m2",
+  "n_venta_m2",
+  "arriendo_usd",
+  "arriendo_local",
+  "arriendo_ppa",
+  "arriendo_m2_usd",
+  "venta_m2_usd",
+  "venta_usd",
+  "rentabilidad",
+  "pct_salario",
+  "area_m2",
+  "dias",
+  "pct_mascotas",
+  "pct_amoblado",
+  "pct_apartamento",
+  "pct_casa",
+  "pct_apartaestudio",
+  "pct_habitacion",
+  "url",
+  "moneda",
+  "pais_nombre"
+ ],
+ "pais": "colombia"
+}

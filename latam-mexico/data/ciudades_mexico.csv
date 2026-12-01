@@ -1,0 +1,8 @@
+id,pais,nombre,n_arriendo,n_venta,n_m2,n_venta_m2,arriendo_usd,arriendo_local,arriendo_ppa,arriendo_m2_usd,venta_m2_usd,venta_usd,rentabilidad,pct_salario,area_m2,dias,pct_mascotas,pct_amoblado,pct_apartamento,pct_casa,pct_apartaestudio,pct_habitacion,url,moneda,pais_nombre
+ciudad-de-mexico,mx,Ciudad de México,7173,31143,6863,30164,1886,35000,3302,17.34,2631,377123,7.9,365,110,,0.4,21,88.2,11.8,0,0,https://www.aptologia.com/estudios/latam/ciudad/ciudad-de-mexico,MXN,México
+monterrey,mx,Monterrey,3086,5957,2656,5616,1508,28000,2642,17.1,2710,430997,7.6,292,95,,0.5,32.2,74.1,25.9,0,0,https://www.aptologia.com/estudios/latam/ciudad/monterrey,MXN,México
+zapopan,mx,Zapopan,1571,5437,1512,5294,1508,28000,2642,12.84,2425,368854,6.4,292,121,,0.3,15.7,68.7,31.3,0,0,https://www.aptologia.com/estudios/latam/ciudad/zapopan,MXN,México
+guadalajara,mx,Guadalajara,1100,4214,1064,4120,1239,23000,2170,15.11,2991,263986,6.1,240,80,,1.4,22.6,89.3,10.7,0,0,https://www.aptologia.com/estudios/latam/ciudad/guadalajara,MXN,México
+san-pedro-garza-garcia,mx,San Pedro Garza García,1129,2734,1014,2582,2963,55000,5189,24.15,4702,1304036,6.2,574,127,,0.5,31.9,80.7,19.3,0,0,https://www.aptologia.com/estudios/latam/ciudad/san-pedro-garza-garcia,MXN,México
+tulum,mx,Tulum,1095,148,965,132,997,18500,1745,11.34,2465,,5.5,193,94,,0,0.2,82.8,17.2,0,0,https://www.aptologia.com/estudios/latam/ciudad/tulum,MXN,México
+el-marques,mx,El Marqués,3,159,3,156,,,,,1361,172399,,,,,,,,,,,https://www.aptologia.com/estudios/latam/ciudad/el-marques,MXN,México

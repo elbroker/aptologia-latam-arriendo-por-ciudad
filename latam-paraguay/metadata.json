@@ -1,0 +1,55 @@
+{
+ "slug": "latam-paraguay",
+ "title_es": "Arriendo y vivienda en Paraguay: precios por ciudad en moneda local y dólares (Aptología, corte 14 nov 2026)",
+ "title_en": "Rent and housing prices in Paraguay by city, local currency and USD (Aptología, 14 Nov 2026 cut-off)",
+ "url": "https://www.aptologia.com/estudios/latam/paraguay",
+ "desc_es": "Arriendo, venta por m², rentabilidad y % del salario mínimo por ciudad en Paraguay, con n.",
+ "links": [
+  "https://www.aptologia.com/estudios/latam/paraguay",
+  "https://www.aptologia.com/estudios/latam/json/paraguay.json",
+  "https://www.aptologia.com/llms/paraguay-full.txt",
+  "https://www.aptologia.com/estudios/latam"
+ ],
+ "files": [
+  {
+   "name": "ciudades_paraguay.csv",
+   "source": "https://www.aptologia.com/estudios/latam/json/paraguay.json",
+   "rows": 5,
+   "header": "id,pais,nombre,n_arriendo,n_venta,n_m2,n_venta_m2,arriendo_usd,arriendo_local,arriendo_ppa,arriendo_m2_usd,venta_m2_usd,venta_usd,rentabilidad,pct_salario,area_m2,dias,pct_mascotas,pct_amoblado,pct_apartamento,pct_casa,pct_apartaestudio,pct_habitacion,url,moneda,pais_nombre"
+  }
+ ],
+ "nfiles": 1,
+ "nrows": 5,
+ "temporal": "2026-11-14",
+ "spatial": "Paraguay",
+ "citation": "Aptologia (2026). Arriendo y vivienda en Latinoamérica. Corte del 14 de noviembre de 2026. https://www.aptologia.com/estudios/latam/paraguay. CC BY 4.0.",
+ "variables": [
+  "id",
+  "pais",
+  "nombre",
+  "n_arriendo",
+  "n_venta",
+  "n_m2",
+  "n_venta_m2",
+  "arriendo_usd",
+  "arriendo_local",
+  "arriendo_ppa",
+  "arriendo_m2_usd",
+  "venta_m2_usd",
+  "venta_usd",
+  "rentabilidad",
+  "pct_salario",
+  "area_m2",
+  "dias",
+  "pct_mascotas",
+  "pct_amoblado",
+  "pct_apartamento",
+  "pct_casa",
+  "pct_apartaestudio",
+  "pct_habitacion",
+  "url",
+  "moneda",
+  "pais_nombre"
+ ],
+ "pais": "paraguay"
+}

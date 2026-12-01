@@ -1,0 +1,55 @@
+{
+ "slug": "latam-brasil",
+ "title_es": "Arriendo y vivienda en Brasil: precios por ciudad en moneda local y dólares (Aptología, corte 14 nov 2026)",
+ "title_en": "Rent and housing prices in Brazil by city, local currency and USD (Aptología, 14 Nov 2026 cut-off)",
+ "url": "https://www.aptologia.com/estudios/latam/brasil",
+ "desc_es": "Arriendo, venta por m², rentabilidad y % del salario mínimo por ciudad en Brasil, con n.",
+ "links": [
+  "https://www.aptologia.com/estudios/latam/brasil",
+  "https://www.aptologia.com/estudios/latam/json/brasil.json",
+  "https://www.aptologia.com/llms/brasil-full.txt",
+  "https://www.aptologia.com/estudios/latam"
+ ],
+ "files": [
+  {
+   "name": "ciudades_brasil.csv",
+   "source": "https://www.aptologia.com/estudios/latam/json/brasil.json",
+   "rows": 63,
+   "header": "id,pais,nombre,n_arriendo,n_venta,n_m2,n_venta_m2,arriendo_usd,arriendo_local,arriendo_ppa,arriendo_m2_usd,venta_m2_usd,venta_usd,rentabilidad,pct_salario,area_m2,dias,pct_mascotas,pct_amoblado,pct_apartamento,pct_casa,pct_apartaestudio,pct_habitacion,url,moneda,pais_nombre"
+  }
+ ],
+ "nfiles": 1,
+ "nrows": 63,
+ "temporal": "2026-11-14",
+ "spatial": "Brasil",
+ "citation": "Aptologia (2026). Arriendo y vivienda en Latinoamérica. Corte del 14 de noviembre de 2026. https://www.aptologia.com/estudios/latam/brasil. CC BY 4.0.",
+ "variables": [
+  "id",
+  "pais",
+  "nombre",
+  "n_arriendo",
+  "n_venta",
+  "n_m2",
+  "n_venta_m2",
+  "arriendo_usd",
+  "arriendo_local",
+  "arriendo_ppa",
+  "arriendo_m2_usd",
+  "venta_m2_usd",
+  "venta_usd",
+  "rentabilidad",
+  "pct_salario",
+  "area_m2",
+  "dias",
+  "pct_mascotas",
+  "pct_amoblado",
+  "pct_apartamento",
+  "pct_casa",
+  "pct_apartaestudio",
+  "pct_habitacion",
+  "url",
+  "moneda",
+  "pais_nombre"
+ ],
+ "pais": "brasil"
+}

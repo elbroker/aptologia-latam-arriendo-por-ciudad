@@ -1,0 +1,4 @@
+id,pais,nombre,n_arriendo,n_venta,n_m2,n_venta_m2,arriendo_usd,arriendo_local,arriendo_ppa,arriendo_m2_usd,venta_m2_usd,venta_usd,rentabilidad,pct_salario,area_m2,dias,pct_mascotas,pct_amoblado,pct_apartamento,pct_casa,pct_apartaestudio,pct_habitacion,url,moneda,pais_nombre
+quito,ec,Quito,1184,4757,1118,4593,950,950,1638,7.14,894,165000,9.6,197,123,,1.1,26.4,65.3,24.2,10.5,0,https://www.aptologia.com/estudios/latam/ciudad/quito,USD,Ecuador
+guayaquil,ec,Guayaquil,1476,3185,1290,2868,1000,1000,1724,7.41,1064,195000,8.4,207,130,,0.3,18.8,56.2,38.3,5.5,0,https://www.aptologia.com/estudios/latam/ciudad/guayaquil,USD,Ecuador
+cuenca,ec,Cuenca,162,1335,135,1104,650,650,1121,5.33,1018,175000,6.3,135,120,,0,24.1,60.5,33.3,6.2,0,https://www.aptologia.com/estudios/latam/ciudad/cuenca,USD,Ecuador
